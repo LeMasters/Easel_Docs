@@ -1,0 +1,39 @@
+# The site's menu, in order. "file" is a Markdown file's name without .md.
+# The Previous and Next links follow this order within each heading.
+# A page with "pages" under it shows them in the menu once a reader opens it.
+- heading: How portfolios work
+  pages:
+    - { file: first-portfolio-guidelines, label: First portfolio guidelines }
+    - { file: best-practices, label: Best practices }
+
+- heading: How to get started with Easel
+  pages:
+    - { file: organizing-your-work, label: Organize your work }
+    - file: Easel_Worksheets_Master
+      label: Fill out the worksheets
+      pages:
+        - { file: Easel_profileWorksheet, label: Profile }
+        - { file: Easel_experienceWorksheet, label: Experience }
+        - { file: Easel_educationToolsWorksheet, label: Education / Tools }
+        - { file: Easel_artifactCaseStudyWorksheet, label: "Artifact: Case Study" }
+        - { file: Easel_artifactFeatureWorksheet, label: "Artifact: Feature" }
+        - { file: Easel_artifactNoteWorksheet, label: "Artifact: Note" }
+        - { file: Easel_artifactGalleryWorksheet, label: "Artifact: Gallery" }
+        - { file: organizing-images, label: Organize your images }
+    - file: setup-instructions
+      label: Set up your site
+      pages:
+        - { file: setup-1-copy-easel, label: "1. Get your copy of Easel" }
+        - { file: setup-2-connect-pages-cms, label: "2. Connect Pages CMS" }
+        - { file: setup-3-fill-in-the-forms, label: "3. Fill in the forms" }
+        - { file: setup-4-publish-and-update, label: "4. Publish, check, update" }
+        - { file: setup-troubleshooting, label: Troubleshooting }
+
+- heading: How the Easel Portfolio Engine works
+  pages:
+    - { file: how-hugo-works, label: How Hugo works }
+
+- heading: Advanced topics
+  pages:
+    - { file: own-domain, label: Setting up your own domain }
+    - { file: search-engines-and-ai, label: Search engines and AI }

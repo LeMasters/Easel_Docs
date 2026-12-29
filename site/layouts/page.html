@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="wrap layout">
+  <details class="menu-phone">
+    <summary>Menu</summary>
+    <nav aria-label="Guides">{{ partial "menu.html" . }}</nav>
+  </details>
+  <nav class="menu-side" aria-label="Guides">{{ partial "menu.html" . }}</nav>
+  <div>
+    <main id="content" class="prose">
+      {{ .Content }}
+    </main>
+    {{ partial "pager.html" . }}
+  </div>
+</div>
+{{ end }}

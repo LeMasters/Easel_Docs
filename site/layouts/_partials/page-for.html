@@ -1,0 +1,4 @@
+{{- /* Finds a page by its Markdown file's name, without .md. */ -}}
+{{- $found := false -}}
+{{- range site.RegularPages }}{{ if eq (lower .File.ContentBaseName) (lower $) }}{{ $found = . }}{{ end }}{{ end -}}
+{{- return $found -}}

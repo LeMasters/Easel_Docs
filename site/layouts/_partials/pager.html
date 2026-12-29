@@ -1,0 +1,23 @@
+{{- $here := .File.ContentBaseName -}}
+{{- range site.Data.menu -}}
+  {{- $flat := slice -}}
+  {{- range .pages }}{{ $flat = $flat | append . }}{{ range .pages }}{{ $flat = $flat | append . }}{{ end }}{{ end -}}
+  {{- range $i, $p := $flat -}}
+    {{- if eq $p.file $here -}}
+      {{- $prev := cond (gt $i 0) (index $flat (sub $i 1)) false -}}
+      {{- $next := cond (lt (add $i 1) (len $flat)) (index $flat (add $i 1)) false -}}
+<nav class="pager" aria-label="Previous and next">
+  {{- with $prev }}{{ $item := . }}{{ with partial "page-for.html" .file }}
+  <a rel="prev" href="{{ .RelPermalink }}"><span>Previous</span> {{ $item.label }}</a>
+  {{- end }}{{ else }}
+  <a href="{{ site.Home.RelPermalink }}"><span>Back to</span> Start Here</a>
+  {{- end }}
+  {{- with $next }}{{ $item := . }}{{ with partial "page-for.html" .file }}
+  <a rel="next" href="{{ .RelPermalink }}"><span>Next</span> {{ $item.label }}</a>
+  {{- end }}{{ else }}{{ if $prev }}
+  <a class="pager__home" href="{{ site.Home.RelPermalink }}"><span>Back to</span> Start Here</a>
+  {{- end }}{{ end }}
+</nav>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

@@ -1,0 +1,86 @@
+/* The Easel guides site. Plain CSS; colours and typefaces follow Alexander's "ink" scheme. */
+
+:root {
+  color-scheme: light;
+  --text: #16181b;
+  --muted: #5d636b;
+  --bg: #ffffff;
+  --rule: #e3e5e8;
+  --tint: #f4f5f7;
+  --accent: #2a4bc4;
+  --font-text: "Atkinson Hyperlegible Next Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-title: "Fraunces Variable", Georgia, "Times New Roman", serif;
+  --gutter: clamp(1rem, 0.6rem + 1.8vw, 1.75rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a { color: var(--accent); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.wrap { max-inline-size: 72rem; margin-inline: auto; padding-inline: var(--gutter); }
+
+.skip-link { position: absolute; inset-block-start: -10rem; inset-inline-start: var(--gutter); padding: 0.6rem 1rem; background: var(--accent); color: var(--bg); }
+.skip-link:focus-visible { inset-block-start: 0.6rem; }
+
+/* Header and footer */
+.masthead { padding-block: 1rem; border-block-end: 1px solid var(--rule); }
+.masthead__name { font-family: var(--font-title); font-size: 1.6rem; font-weight: 700; letter-spacing: -0.02em; color: inherit; text-decoration: none; }
+.masthead__name:hover { text-decoration: underline; }
+.masthead__sub { margin-inline-start: 0.6rem; color: var(--muted); }
+.footer { margin-block-start: 4rem; padding-block: 1.5rem; border-block-start: 1px solid var(--rule); font-size: 0.92rem; color: var(--muted); }
+
+/* Menu: a "Menu" button on phones, a column at the left on wider screens */
+.menu-side { display: none; }
+.menu-phone { margin-block: 1rem; border: 1px solid var(--rule); border-radius: 0.4rem; }
+.menu-phone summary { padding: 0.7rem 1rem; font-weight: 700; cursor: pointer; }
+.menu-phone nav { padding: 0 1rem 1rem; }
+.layout nav:not(.pager) { font-size: 0.97rem; line-height: 1.4; }
+.menu__heading { margin: 1.4rem 0 0.3rem; font-weight: 700; }
+.layout nav ul { margin: 0; padding: 0; list-style: none; }
+.layout nav ul ul { margin: 0.1rem 0 0.4rem 0.6rem; padding-inline-start: 0.7rem; border-inline-start: 1px solid var(--rule); }
+.layout nav:not(.pager) a { display: inline-block; padding-block: 0.3rem; color: var(--muted); text-decoration: none; }
+.layout nav:not(.pager) a:hover { color: var(--accent); text-decoration: underline; }
+.layout nav a[aria-current] { color: var(--accent); font-weight: 700; }
+
+@media (min-width: 56rem) {
+  .layout { display: grid; grid-template-columns: 16rem minmax(0, 1fr); gap: 3.5rem; }
+  .menu-phone { display: none; }
+  .menu-side { display: block; align-self: start; padding-block: 2.4rem; }
+}
+
+/* Text */
+.prose { padding-block-start: 1rem; max-inline-size: 46rem; overflow-wrap: break-word; }
+.wrap.prose--home { max-inline-size: calc(46rem + 2 * var(--gutter)); padding-block-start: 1.5rem; }
+.prose h1 { margin: 0.6rem 0 0.8rem; font-family: var(--font-title); font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem); line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
+.prose h2 { margin: 2.4rem 0 0.6rem; font-size: 1.45rem; line-height: 1.25; text-wrap: balance; }
+.prose h3 { margin: 1.8rem 0 0.4rem; font-size: 1.18rem; line-height: 1.3; }
+.prose h4 { margin: 1.3rem 0 0.3rem; font-size: 1rem; }
+.prose li { margin-block: 0.35rem; }
+.prose img { display: block; max-inline-size: 100%; block-size: auto; margin-block: 1.5rem; }
+.prose code { padding: 0.1em 0.3em; background: var(--tint); border-radius: 0.2rem; font-size: 0.9em; }
+.prose blockquote { margin: 0.8rem 0; padding: 0.1rem 1rem; border-inline-start: 3px solid var(--rule); color: var(--muted); }
+/* The "Caveat lector" line above a title */
+.prose > blockquote:first-child { padding: 0; border: 0; font-size: 0.92rem; }
+.prose li:has(> input[type="checkbox"]) { list-style: none; margin-inline-start: -1.3rem; }
+
+.table { margin-block: 1.2rem; overflow-x: auto; }
+.table table { border-collapse: collapse; inline-size: 100%; min-inline-size: 34rem; font-size: 0.97rem; line-height: 1.45; }
+.table th, .table td { padding: 0.6rem 0.8rem 0.6rem 0; border-block-end: 1px solid var(--rule); text-align: start; vertical-align: top; }
+
+/* Previous and next */
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; max-inline-size: 46rem; margin-block-start: 3rem; padding-block-start: 1.2rem; border-block-start: 1px solid var(--rule); }
+.pager a { font-weight: 700; }
+.pager a:last-child:not(:first-child) { margin-inline-start: auto; text-align: end; }
+.pager span { display: block; font-size: 0.92rem; font-weight: 400; color: var(--muted); }
+
+@media print { .menu-side, .menu-phone, .pager, .skip-link { display: none; } .layout { display: block; } }

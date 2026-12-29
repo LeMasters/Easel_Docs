@@ -1,0 +1,34 @@
+{{- $name := site.Title -}}
+{{- $h1 := "" -}}
+{{- with findRESubmatch `(?s)<h1[^>]*>(.*?)</h1>` .Content 1 }}{{ $h1 = index . 0 1 | plainify | htmlUnescape | strings.TrimSpace }}{{ end -}}
+{{- $css := resources.Get "main.css" | minify | fingerprint -}}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ $h1 | default $name }}{{ else }}{{ with $h1 }}{{ . }} | {{ end }}{{ $name }}{{ end }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="{{ "fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: "Atkinson Hyperlegible Next Variable"; font-weight: 200 800; font-display: swap; src: url({{ "fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" | relURL }}) format("woff2"); }
+    @font-face { font-family: "Atkinson Hyperlegible Next Variable"; font-style: italic; font-weight: 200 800; font-display: swap; src: url({{ "fonts/atkinson-hyperlegible-next-latin-wght-italic.woff2" | relURL }}) format("woff2"); }
+    @font-face { font-family: "Fraunces Variable"; font-weight: 100 900; font-display: swap; src: url({{ "fonts/fraunces-latin-wght-normal.woff2" | relURL }}) format("woff2"); }
+  </style>
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="masthead__name" href="{{ site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>Easel</a>
+      <span class="masthead__sub">Portfolio guides</span>
+    </div>
+  </header>
+  {{ block "main" . }}{{ end }}
+  <footer class="footer">
+    <div class="wrap">Garrison LeMasters | Department of Emerging Technology in Business and Design, College of Creative Arts, Miami University</div>
+  </footer>
+</body>
+</html>

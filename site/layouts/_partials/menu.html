@@ -1,0 +1,21 @@
+{{- $here := .File.ContentBaseName -}}
+<a href="{{ site.Home.RelPermalink }}">Start Here</a>
+{{ range site.Data.menu -}}
+<p class="menu__heading">{{ .heading }}</p>
+<ul>
+  {{- range .pages }}
+  {{- $open := eq .file $here }}
+  {{- range .pages }}{{ if eq .file $here }}{{ $open = true }}{{ end }}{{ end }}
+  <li>
+    {{- partial "menu-link.html" (dict "item" . "here" $here) }}
+    {{- if and $open .pages }}
+    <ul>
+      {{- range .pages }}
+      <li>{{ partial "menu-link.html" (dict "item" . "here" $here) }}</li>
+      {{- end }}
+    </ul>
+    {{- end }}
+  </li>
+  {{- end }}
+</ul>
+{{ end -}}

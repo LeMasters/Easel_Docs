@@ -1,0 +1,13 @@
+{{- /* Links between the Markdown files (own-domain.md) work on GitHub as written;
+       here they become links to the pages. Other links are left alone. */ -}}
+{{- $url := .Destination -}}
+{{- $u := urls.Parse $url -}}
+{{- if and (not $u.Host) (strings.HasSuffix $u.Path ".md") -}}
+  {{- $name := path.BaseName $u.Path -}}
+  {{- $url = "" -}}
+  {{- if eq $name "start-here" }}{{ $url = site.Home.RelPermalink }}
+  {{- else }}{{ with partial "page-for.html" $name }}{{ $url = .RelPermalink }}{{ end }}{{ end -}}
+  {{- if $url }}{{ with $u.Fragment }}{{ $url = printf "%s#%s" $url . }}{{ end }}
+  {{- else }}{{ warnf "%s links to %q, which is not a page on this site" $.Page.File.Path $.Destination }}{{ end -}}
+{{- end -}}
+{{- if $url }}<a href="{{ $url | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text }}</a>{{ else }}{{ .Text }}{{ end -}}

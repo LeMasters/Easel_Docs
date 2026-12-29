@@ -49,10 +49,10 @@ Each Artifact is one Markdown file: labelled fields at the top (title, Presentat
 - [Instructor setup guide](faculty/instructor-setup-guide.md): the platform's current state, setup steps, a verification checklist, troubleshooting, lessons learned, roadmap.
 
 **Example Docs That Might Come With Portfolio Setup Kit**
-- [Start Here](student-guides/start-here.md): the home page of the student guides site, <https://lemasters.github.io/Easel_Docs/>, which publishes `student-guides/` and `worksheets/` (not `faculty/` or `archive/`). The site's menu is built from Start Here: its headings and the lists of links under them, in the same order. To change the menu, edit that page.
+- [Start Here](student-guides/start-here.md): the home page of the student guides site, <https://lemasters.github.io/Easel_Docs/>, which publishes `student-guides/` only. The site's menu is built from Start Here: its headings and the lists of links under them, in the same order. To change the menu, edit that page.
 - [Setup instructions](student-guides/setup-instructions.md): from copying the template to the first published page, in four parts plus troubleshooting.
-- [Easel worksheets](worksheets/Easel_Worksheets_Master.md): one blank worksheet for each kind of content, to fill in before opening Pages CMS.
-- [Organizing your work](student-guides/organizing-your-work.md) and [organizing your images](worksheets/organizing-images.md)
+- [Easel worksheets](student-guides/worksheets.md): how students get their own copy of the [Google Doc](https://docs.google.com/document/d/19vYh8JxdE_hL4MCn5LX87fD-nsedeS94pwmrljYAmGk/edit), with a tab for each kind of content, to fill in before opening Pages CMS. The Google Doc is the current version. The Markdown files in `worksheets/` are the earlier copies: not on the site, and no longer kept up to date.
+- [Organizing your work](student-guides/organizing-your-work.md)
 - [Portfolio worksheet](archive/portfolio-worksheet.md): the earlier single worksheet, kept for its Appearance and Analytics sections.
 - [Best practices](student-guides/best-practices.md): image sizes, files, writing, testing.
 - [Guidelines for setting up your first portfolio](student-guides/first-portfolio-guidelines.md): twelve short habits.

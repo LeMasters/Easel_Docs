@@ -19,7 +19,7 @@ The most important thing is that we get started.  We've organized things here in
 Getting ready to build your portfolio with Easel:
 
 1. [Organize your work](organizing-your-work.md)
-2. [Fill out the worksheets](../worksheets/Easel_Worksheets_Master.md)
+2. [Fill out the worksheets](worksheets.md)
 3. [Set up your site](setup-instructions.md)
 4. [Best practices](best-practices.md)
    

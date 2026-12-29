@@ -1,17 +1,17 @@
 # Education / Tools
-*For Easel 0.8 | Last Updated: 27 December 2026*
+*For Easel 0.8 | Last Updated: 29 December 2026*
 
 > Fill out this form before you go online to add content to your Portfolio. All fields are required unless "Optional" appears in the narrative below.
 >
 > Education and Tools are separate forms online, and separate sections of your Main page.
 
-## Education
-> Repeat these fields for each degree or certificate.
-
-### Order
-> 1 is first, 2 second, and so on. Usually, the most recent comes first.
+## Order
+> Where this degree or certificate appears in the Education list: 1 is first, 2 second, and so on. Usually, the most recent comes first.
 
 &nbsp;
+
+## Education
+> Repeat these fields, and Order above, for each degree or certificate.
 
 ### Degree or certificate
 > E.g., "B.S., Games + Simulation (expected)."

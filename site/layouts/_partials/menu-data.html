@@ -1,0 +1,46 @@
+{{- /* Builds the menu from the Markdown files, so there is no separate menu file.
+
+       start-here.md: each "## Heading" is a menu heading, and each list item under it
+       that begins with a link to a .md file is a menu entry, in the same order.
+       The pages listed the same way on an entry's own page appear under that entry
+       once a reader opens it (the worksheets, the setup steps).
+       Links inside sentences are ignored.
+
+       Returns a slice of { heading, pages: [ { file, label, pages: [ { file, label } ] } ] }. */ -}}
+{{- $item := `(?m)^[ \t]*(?:[-*+]|\d+[.)])[ \t]+\[([^\]]+)\]\(([^)\s]+)\.md(?:#[^)]*)?\)` -}}
+{{- $line := printf `(?m)^##[ \t]+(.+?)[ \t#]*$|%s` $item -}}
+
+{{- /* First pass: every page listed on Start Here, so none is repeated as a sub-page. */ -}}
+{{- $listed := slice "start-here" -}}
+{{- range findRESubmatch $item site.Home.RawContent -}}
+  {{- $listed = $listed | append (lower (path.Base (index . 2))) -}}
+{{- end -}}
+
+{{- $menu := slice -}}
+{{- $heading := "" -}}
+{{- $pages := slice -}}
+{{- range findRESubmatch $line site.Home.RawContent -}}
+  {{- if index . 1 -}}
+    {{- if $pages }}{{ $menu = $menu | append (dict "heading" $heading "pages" $pages) }}{{ end -}}
+    {{- $heading = index . 1 | markdownify | plainify | htmlUnescape -}}
+    {{- $pages = slice -}}
+  {{- else -}}
+    {{- $label := index . 2 | markdownify | plainify | htmlUnescape -}}
+    {{- with partial "page-for.html" (path.Base (index . 3)) -}}
+      {{- $subs := slice -}}
+      {{- range findRESubmatch $item .RawContent -}}
+        {{- $subLabel := index . 1 | markdownify | plainify | htmlUnescape -}}
+        {{- $subFile := path.Base (index . 2) -}}
+        {{- if not (in $listed (lower $subFile)) -}}
+          {{- with partial "page-for.html" $subFile -}}
+            {{- $subs = $subs | append (dict "file" .File.ContentBaseName "label" $subLabel) -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $pages = $pages | append (dict "file" .File.ContentBaseName "label" $label "pages" $subs) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $pages }}{{ $menu = $menu | append (dict "heading" $heading "pages" $pages) }}{{ end -}}
+{{- if not $menu }}{{ warnf "start-here.md lists no pages, so the menu is empty" }}{{ end -}}
+{{- return $menu -}}

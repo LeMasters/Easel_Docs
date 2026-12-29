@@ -49,7 +49,7 @@ Each Artifact is one Markdown file: labelled fields at the top (title, Presentat
 - [Instructor setup guide](faculty/instructor-setup-guide.md): the platform's current state, setup steps, a verification checklist, troubleshooting, lessons learned, roadmap.
 
 **Example Docs That Might Come With Portfolio Setup Kit**
-- [Start Here](student-guides/start-here.md): the home page of the student guides site, <https://lemasters.github.io/Easel_Docs/>, which publishes `student-guides/` and `worksheets/` (not `faculty/` or `archive/`). Its menu is `site/data/menu.yaml`.
+- [Start Here](student-guides/start-here.md): the home page of the student guides site, <https://lemasters.github.io/Easel_Docs/>, which publishes `student-guides/` and `worksheets/` (not `faculty/` or `archive/`). The site's menu is built from Start Here: its headings and the lists of links under them, in the same order. To change the menu, edit that page.
 - [Setup instructions](student-guides/setup-instructions.md): from copying the template to the first published page, in four parts plus troubleshooting.
 - [Easel worksheets](worksheets/Easel_Worksheets_Master.md): one blank worksheet for each kind of content, to fill in before opening Pages CMS.
 - [Organizing your work](student-guides/organizing-your-work.md) and [organizing your images](worksheets/organizing-images.md)

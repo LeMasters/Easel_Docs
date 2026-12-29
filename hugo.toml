@@ -1,7 +1,7 @@
 # The Easel guides site. GitHub builds it on every push (.github/workflows/hugo.yml).
 #
 # The pages are the Markdown files in student-guides/ and worksheets/; edit them there.
-# start-here.md is the home page. The menu is site/data/menu.yaml.
+# start-here.md is the home page, and the menu is built from its headings and lists of links.
 # faculty/, archive/ and README.md are not published on the site.
 baseURL = "https://lemasters.github.io/Easel_Docs/"
 languageCode = "en-us"
@@ -29,9 +29,6 @@ disableKinds = ["section", "taxonomy", "term", "rss"]
   [[module.mounts]]
     source = "site/layouts"
     target = "layouts"
-  [[module.mounts]]
-    source = "site/data"
-    target = "data"
   [[module.mounts]]
     source = "site/assets"
     target = "assets"

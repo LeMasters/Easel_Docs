@@ -1,5 +1,5 @@
 {{- $here := .File.ContentBaseName -}}
-{{- range site.Data.menu -}}
+{{- range partial "menu-data.html" . -}}
   {{- $flat := slice -}}
   {{- range .pages }}{{ $flat = $flat | append . }}{{ range .pages }}{{ $flat = $flat | append . }}{{ end }}{{ end -}}
   {{- range $i, $p := $flat -}}

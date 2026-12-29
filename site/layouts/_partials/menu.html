@@ -1,7 +1,7 @@
 {{- $here := .File.ContentBaseName -}}
 <a href="{{ site.Home.RelPermalink }}">Start Here</a>
-{{ range site.Data.menu -}}
-<p class="menu__heading">{{ .heading }}</p>
+{{ range partial "menu-data.html" . -}}
+{{ with .heading }}<p class="menu__heading">{{ . }}</p>{{ end }}
 <ul>
   {{- range .pages }}
   {{- $open := eq .file $here }}

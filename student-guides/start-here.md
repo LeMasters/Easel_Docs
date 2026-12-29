@@ -13,7 +13,6 @@ The most important thing is that we get started.  We've organized things here in
 ## How portfolios work
 
 * [First portfolio guidelines](first-portfolio-guidelines.md)
-* [Best practices](best-practices.md)
 
 ## How to get started with Easel
 
@@ -22,6 +21,8 @@ Getting ready to build your portfolio with Easel:
 1. [Organize your work](organizing-your-work.md)
 2. [Fill out the worksheets](../worksheets/Easel_Worksheets_Master.md)
 3. [Set up your site](setup-instructions.md)
+4. [Best practices](best-practices.md)
+   
 
 ## How the Easel Portfolio Engine works
 

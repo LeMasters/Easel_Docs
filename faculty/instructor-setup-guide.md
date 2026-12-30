@@ -2,7 +2,7 @@
 
 # Student portfolio platform: instructor setup guide
 
-*Last Updated: 29 December 2026*
+*Last Updated: 30 December 2026*
 
 > **About this copy.** This is the faculty copy of the instructor guide, kept in the `Easel_Docs` repository (in `ETBD_Portfolio_Project` until 27 December 2026). Links in section H point to the Markdown copies of the student guides in `student-guides/`; those copies are now newer than the Claude Docs they came from (terms updated 27 December 2026). References to `CLAUDE-NOTES.md`, the fill runbook and `Alexander/CLAUDE.md` are to Garrison's working notes, which are not in this repository.
 
@@ -159,7 +159,7 @@ Copies made with "Use this template" are independent: later changes to the templ
 
 **Terms updated 27 Dec** in the Markdown files here. The Claude Docs they came from still have the older terms. **Setup Instructions revised 27 Dec** for Easel 0.8 and Pages CMS 3: the template starts empty; sign in with GitHub; only Save publishes; the free plan is enough; don't use "Start a new site".
 
-- **Easel worksheets** (current): the Google Doc [Easel Portfolio Worksheets](https://docs.google.com/document/d/19vYh8JxdE_hL4MCn5LX87fD-nsedeS94pwmrljYAmGk/edit), with a tab for each kind of content, stamped with the Easel version they are for. Students copy it from [Fill Out the Worksheets](../student-guides/worksheets.md). The Markdown files in `worksheets/` are the earlier copies: hidden from the site since 29 December 2026, and no longer kept up to date.
+- **Easel worksheets** (current): the Google Doc [Easel Portfolio Worksheets](https://docs.google.com/document/d/12yaauPlc98Qg9u0XlSeD8kxzGNL-Jy3Ck0ooLbg5Mqg/edit), with a tab for each kind of content, stamped with the Easel version they are for. Students copy it from [Fill Out the Worksheets](../student-guides/worksheets.md). The Markdown files in `worksheets/` are the earlier copies: hidden from the site since 29 December 2026, and no longer kept up to date.
 - **Student instructions:** [Your Portfolio Site: Setup Instructions](../student-guides/setup-instructions.md). Claude Doc, 11 Nov 2026; revised for Alexander 21 Nov (eight forms, troubleshooting); Projects field order matched to the form 22 Nov; 22 Nov (late): Tools notes stay general, and "Two habits that save work" (check Order numbers before saving; upload one image at a time); 23 Nov (late): Selected Work in the forms list and table, related work in Experience.
 - **Best practices:** [Portfolio Site: Best Practices](../student-guides/best-practices.md): photo sizes, exporting, files, writing, testing. Claude Doc, 11 Nov 2026; revised for Alexander 21 Nov (image sizes per form, field-by-field writing table); wide-card crop note and "Sections that tell the story" added 22 Nov; Tools Note row rewritten 22 Nov (general only); form names updated for 0.6.6 (23 Nov); the guidelines it cites renamed *Prototype Guidelines for ETBD Games Portfolio (INTERNAL)* (24 Nov). The section-picture size (up to 1600 px, under about 300 KB) is a recommendation, not yet in the README.
 - **Earlier single worksheet** (archived): [Portfolio Worksheet: Plan Your Content Before Pages CMS](../archive/portfolio-worksheet.md). Claude Doc, 22 Nov 2026, **version 1.4** (for Alexander 0.6.7; 1.3 was for 0.6.6; change log at its end): a blank, form-by-form worksheet (all eight forms, in Pages CMS order and labels) with an image table and a final checklist, for students to fill in before opening Pages CMS. Its section-picture hint (about 1200 px on the long side) is a recommendation, not in the form.

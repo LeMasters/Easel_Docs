@@ -1,6 +1,6 @@
 # Easel Portfolio Engine: Start Here
 
-*Last Updated: 29 December 2026*
+*Last Updated: 30 December 2026*
 
 Portfolios seem like they should be fairly straightforward. Your portfolio is just a collection of all your greatest hits, right? Kinda! Showing people *what* you've done is only a fraction of the job that a portfolio needs to do. It *also* needs to tell viewers (1) how they should interpret the work they're seeing, and (2) what that work really says about you as a designer, a developer, an artist. 
 
@@ -16,19 +16,22 @@ The most important thing is that we get started.  We've organized things here in
 
 ## How to get started with Easel
 
-Getting ready to build your portfolio with Easel:
+First, set up a blank Portfolio using GitHub and Pages CMS.
+
+* [Quick Start: set up your site](quick-start.md)
+
+Once that's set up, the real work begins.  Here's an overview of how to prep your portfolio for Easel:
 
 1. [Organize your work](organizing-your-work.md)
 2. [Fill out the worksheets](worksheets.md)
-3. [Set up your site](setup-instructions.md)
-4. [Best practices](best-practices.md)
+3. [Best practices](best-practices.md)
    
-
 ## How the Easel Portfolio Engine works
 
 * [How Hugo works](how-hugo-works.md)
 
 ## Advanced topics
 
+* [Detailed setup instructions](setup-instructions.md)
 * [Setting up your own domain](own-domain.md)
 * [Search engines and AI](search-engines-and-ai.md)

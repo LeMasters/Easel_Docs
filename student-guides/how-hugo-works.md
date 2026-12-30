@@ -2,13 +2,13 @@
 
 # How Hugo Works: A Quick Explainer
 
-*Last Updated: 29 December 2026*
+*Last Updated: 30 December 2026*
 
 21 Nov 2026 | Garrison LeMasters
 
 Hugo is a *static site generator*: it takes your text files and a design, and writes out a finished set of ordinary web pages. There is no database and no program running behind your site. Every time you save, Hugo rebuilds every page from scratch, and the new pages replace the old ones.
 
-In this class you use **Easel**, the department's Portfolio engine. Its design is **Alexander**, the Easel theme, which reads your Markdown files, lays out your Artifacts by their Presentation (Case Study, Feature or Note), and makes smaller copies of your images for phones. The forms you fill in through Pages CMS are Easel's forms.
+In this class you use **Easel**, the department's Portfolio engine. Its design is **Alexander**, the Easel theme, which reads your Markdown files, lays out your Artifacts by their Presentation (Case Study, Feature, Note or Gallery Image), and makes smaller copies of your images for phones. The forms you fill in through Pages CMS are Easel's forms.
 
 ## From save to page
 

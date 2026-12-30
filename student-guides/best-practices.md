@@ -1,6 +1,6 @@
 # Portfolio Site: Best Practices
 
-*Last Updated: 29 December 2026*
+*Last Updated: 30 December 2026*
 
 Your site is read quickly, often in a series with other portfolios, and sometimes on a phone. That's not ideal!  Light, well-sized images and short, specific captions are imperative!
 
@@ -10,8 +10,8 @@ Export Artifact images at **1800 × 1200 pixels (3:2), under about 400 KB each**
 
 | Image (form) | How the page shows it | Export at | Aim for |
 | --- | --- | --- | --- |
-| Artifact image (Artifacts) | Case Study or Feature: a card on the home page (3:2; a wide card shows about the middle 60% of a 3:2 image's height, or a squarer image whole). Note: not shown on the home page. All three: whole, uncropped, on the Artifact's own page | 1800 × 1200 px, 3:2 | Under about 400 KB |
-| Section pictures (Artifacts, Sections; Case Studies and Features only) | Whole, about half the page wide, beside a block of text | Any shape, up to 1600 px on the long side | Under about 300 KB |
+| Artifact image (Case Studies, Features, Notes) | Case Study or Feature: a card on the home page (3:2; a wide card shows about the middle 60% of a 3:2 image's height, or a squarer image whole). Note: not shown on the home page. All three: whole, uncropped, on the Artifact's own page | 1800 × 1200 px, 3:2 | Under about 400 KB |
+| Section pictures (Case Studies, Features) | Whole, about half the page wide, beside a block of text | Any shape, up to 1600 px on the long side | Under about 300 KB |
 | Gallery image (Gallery) | A square crop in the gallery grid; whole on its own page | Any shape, up to 2000 px on the long side | Under about 500 KB |
 | Résumé (Profile) | Downloaded, not shown | PDF | Under 1 MB |
 
@@ -47,8 +47,8 @@ These apply the class's *Prototype Guidelines for ETBD Games Portfolio (INTERNAL
 | --- | --- | --- |
 | Area of expertise (Profile) | Say what work you want, in one line | "Level designer and playtester" |
 | About (Profile) | Who you are, what you make, what you're looking for next, in two to four sentences | "I design puzzle levels and run playtests. Looking for a junior level-design role from June 2027." |
-| Caption (Artifacts) | What it is and what you did, in one line | "Puzzle game / Unity / level design, team of four" |
-| Description (Artifacts) | Role, tools, problem solved, outcome; for a Case Study, a short opening, with Sections that tell the story | "Designed four puzzle levels in Unity; reworked two after playtests showed players missed the light mechanic." |
+| Caption (Case Studies, Features, Notes) | What it is and what you did, in one line | "Puzzle game / Unity / level design, team of four" |
+| Description (Case Studies, Features, Notes) | Role, tools, problem solved, outcome; for a Case Study, a short opening, with Sections that tell the story | "Designed four puzzle levels in Unity; reworked two after playtests showed players missed the light mechanic." |
 | What you did (Experience) | Start with a verb; one result per sentence | "Ran weekly playtests and turned notes into design changes." |
 | Note (Tools) | General only: how long, how much, what kind of work. It shows under the tool on your home page, so leave details of a single Artifact for that Artifact's own page | "C#; three years" or "Used on two team projects"; for Traditional media, "Pen and ink, coloured pencil, acrylic on canvas" |
 

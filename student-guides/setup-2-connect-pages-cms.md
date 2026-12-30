@@ -2,12 +2,12 @@
 
 # Part 2: Connect Pages CMS
 
-*For Easel 0.8 | Last Updated: 29 December 2026*
+*For Easel 0.9 | Last Updated: 30 December 2026*
 
 1. Go to **app.pagescms.org** and click **Sign in with GitHub**. (It also offers Google and email. Use GitHub, because your repository is there.) Approve the request. The first time, it may ask you to confirm your name and email.
 2. **Give Pages CMS access to your repository.** When asked to install the Pages CMS app, choose your account, select **Only select repositories**, pick your portfolio repository, and click **Install**.
 3. Back in Pages CMS, **open your repository**. Don't use **Start a new site**: it makes a different, private repository that GitHub won't publish on a free account.
-4. The forms appear on the left: **Profile, Artifacts, Gallery, Experience, Education, Tools, Appearance, Analytics**.
+4. The forms appear on the left: **Profile, Case Studies, Features, Notes, Gallery, Experience, Education, Tools, Appearance, Analytics**.
 
 The free plan is all you need. Ignore **View plans** and the **Roles**, **Cloud storage**, **API & MCP** and **Billing** pages.
 

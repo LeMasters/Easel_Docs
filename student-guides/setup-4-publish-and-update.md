@@ -2,7 +2,7 @@
 
 # Part 4: Publish, check, update
 
-*For Easel 0.8 | Last Updated: 29 December 2026*
+*For Easel 0.9 | Last Updated: 30 December 2026*
 
 - **After each save**, the site updates in one to two minutes. You can watch progress in your repository's **Actions** tab. Several quick saves leave some runs marked "cancelled": that is normal, and only the latest run matters.
 - **Page looks unchanged?** Your browser may be showing a saved copy for up to 10 minutes. Reload while holding Shift (Mac: Cmd-Shift-R; Windows: Ctrl-Shift-R).

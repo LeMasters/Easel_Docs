@@ -17,7 +17,7 @@ What no setting can do for you: make people find your site, or force any company
 
 ## Who owns your work
 
-You do. In the U.S., copyright belongs to you the moment your work exists, with no form to file. Miami's [intellectual property policy](https://codes.ohio.gov/ohio-administrative-code/rule-3339-15-06) recognises students' ownership of their own writing, art, programs and other works.
+You do. In the U.S., copyright belongs to you the moment your work exists, with no form to file. Miami's [intellectual property policy](https://codes.ohio.gov/ohio-administrative-code/rule-3339-15-06) recognizes students' ownership of their own writing, art, programs and other works.
 
 - **The © line.** Your site's footer shows "© year Your Name". It isn't required by law, but it tells visitors you claim your work, and it can make it harder for someone who copies it to argue they didn't know ([U.S. Copyright Office, Circular 3](https://copyright.gov/circs/circ03.pdf)).
 - **Registration** with the Copyright Office is optional. It's needed before you could sue someone in the U.S. over your work. Most students never need it.
@@ -26,7 +26,7 @@ Be careful with work that isn't only yours:
 
 - **Team projects.** Teammates may own the work jointly with you. Name your role and credit the team on the Artifact's page.
 - **Client or sponsored projects.** You may have signed an agreement that gives the work to the client or limits what you can show. Check before you post.
-- **Assets you didn't make.** Asset-store art, music, sound effects, fonts and code libraries belong to their makers. Credit them in the Artifact's description, and follow their licences.
+- **Assets you didn't make.** Asset-store art, music, sound effects, fonts and code libraries belong to their makers. Credit them in the Artifact's description, and follow their licenses.
 
 This guide is general information, not legal advice. For questions about a specific project, ask your instructor or Miami's Office of General Counsel.
 
@@ -62,8 +62,8 @@ Your site uses several signals, because no single one is read by every company:
 
 | Signal | Where it is | What it says | Works if your site is in a subfolder? |
 | --- | --- | --- | --- |
-| `tdm-reservation` tag | Every page | You reserve text-and-data-mining rights. Under EU copyright law this is the recognised opt-out ([W3C TDMRep](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/)). | Yes |
-| `noai, noimageai` tags | Every page | Please don't use this page or its images for AI. Informal; some dataset builders honour it. | Yes |
+| `tdm-reservation` tag | Every page | You reserve text-and-data-mining rights. Under EU copyright law this is the recognized opt-out ([W3C TDMRep](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/)). | Yes |
+| `noai, noimageai` tags | Every page | Please don't use this page or its images for AI. Informal; some dataset builders honor it. | Yes |
 | `robots.txt` crawler list | One file | Named AI-training crawlers (OpenAI's GPTBot, Anthropic's ClaudeBot, Google-Extended, Apple, Meta, Common Crawl and others) may not collect the site. Search crawlers may. | No (see section 5) |
 | `Content-Usage` and `Content-Signal` lines | Same file | The same wish in two newer formats: an IETF draft standard and Cloudflare's policy. | No |
 
@@ -121,7 +121,7 @@ Anything on a public website can be copied by a person or a program that ignores
 - [ ] Every image has alt text
 - [ ] Team projects name my role and credit my teammates
 - [ ] Client or sponsored work is cleared for posting
-- [ ] Assets I didn't make are credited, and their licences allow this use
+- [ ] Assets I didn't make are credited, and their licenses allow this use
 - [ ] Images I want to protect are uploaded at web size, not full resolution
 - [ ] I've decided on AI training (Analytics form) and my site's address
 - [ ] My portfolio is linked from LinkedIn, itch.io and my résumé

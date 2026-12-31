@@ -87,7 +87,7 @@ Five records tell the internet that `janedoe.com` and `www.janedoe.com` live on 
 | A | `@` | `185.199.111.153` | DNS only |
 | CNAME | `www` | `your-username.github.io` | DNS only |
 
-**Proxy status must be DNS only (a grey cloud), not Proxied (an orange cloud).** Cloudflare turns the proxy on by default, so click the orange cloud on each record to turn it grey before you save. With the proxy on, GitHub can't set up the secure `https://` connection for your site.
+**Proxy status must be DNS only (a gray cloud), not Proxied (an orange cloud).** Cloudflare turns the proxy on by default, so click the orange cloud on each record to turn it gray before you save. With the proxy on, GitHub can't set up the secure `https://` connection for your site.
 
 The four numbers are GitHub Pages' addresses, from [GitHub's instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site). Leave TTL on **Auto**.
 
@@ -104,7 +104,7 @@ You don't need to add any file to your repository. Older guides mention a `CNAME
 ## Step 5: Turn on HTTPS and check
 
 1. Stay in the repository's **Settings → Pages**. After the DNS check passes, GitHub sets up a security certificate for your domain. This takes from 15 minutes to about an hour.
-2. When the **Enforce HTTPS** box can be ticked, tick it. Until then it is greyed out; come back later.
+2. When the **Enforce HTTPS** box can be ticked, tick it. Until then it is grayed out; come back later.
 3. Check that each of these opens your portfolio, with a padlock in the address bar:
    - `https://janedoe.com`
    - `https://www.janedoe.com`
@@ -124,8 +124,8 @@ You don't need to add any file to your repository. Older guides mention a `CNAME
 | What you see | What to do |
 | --- | --- |
 | GitHub's DNS check keeps failing | Wait an hour. Then compare your Cloudflare records with the table in Step 3, character by character. |
-| **Enforce HTTPS** stays greyed out | Check every record in Step 3 shows a grey cloud (DNS only). Then, in the repository's **Settings → Pages**, select **Remove** next to the domain, type it again, and **Save**. Wait an hour. |
-| "Not secure" warning or certificate error | Same as above: grey clouds, then remove and re-add the domain. |
+| **Enforce HTTPS** stays grayed out | Check every record in Step 3 shows a gray cloud (DNS only). Then, in the repository's **Settings → Pages**, select **Remove** next to the domain, type it again, and **Save**. Wait an hour. |
+| "Not secure" warning or certificate error | Same as above: gray clouds, then remove and re-add the domain. |
 | The domain shows a 404 page | In the **Actions** tab, check the latest **Publish site** run has a green tick. If not, run it again (Step 4, item 5). |
 | `www.janedoe.com` doesn't work but `janedoe.com` does | Check the CNAME record: name `www`, target `your-username.github.io`, no `https://` and no `/portfolio`. |
 | Images or styles missing on the new address | Republish (Step 4, item 5) so Easel rebuilds the site for its new address. |

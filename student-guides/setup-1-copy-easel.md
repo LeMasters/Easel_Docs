@@ -2,7 +2,7 @@
 
 # Part 1: Get your copy of Easel
 
-*For Easel 0.9 | Last Updated: 30 December 2026*
+*For Easel 0.10 | Last Updated: 30 December 2026*
 
 1. **Make a GitHub account** at github.com, if you don't have one, and verify your email. Choose the username with care: it appears in your site's address. A plain form of your name works best.
 2. **Open the Easel template:** [github.com/LeMasters/Easel_Template_Alexander](https://github.com/LeMasters/Easel_Template_Alexander). Click **Use this template → Create a new repository**.

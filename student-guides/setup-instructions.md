@@ -2,7 +2,7 @@
 
 # Your Portfolio Site: Setup Instructions
 
-Garrison LeMasters | For Easel 0.9 | Last Updated: 30 December 2026
+Garrison LeMasters | For Easel 0.10 | Last Updated: 30 December 2026
 
 ## Overview
 

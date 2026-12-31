@@ -10,7 +10,7 @@ Export Artifact images at **1800 × 1200 pixels (3:2), under about 400 KB each**
 
 | Image (form) | How the page shows it | Export at | Aim for |
 | --- | --- | --- | --- |
-| Artifact image (Case Studies, Features, Notes) | Case Study or Feature: a card on the home page (3:2; a wide card shows about the middle 60% of a 3:2 image's height, or a squarer image whole). Note: not shown on the home page. All three: whole, uncropped, on the Artifact's own page | 1800 × 1200 px, 3:2 | Under about 400 KB |
+| Artifact image (Case Studies, Features, Notes) | Case Study or Feature: a card on the Portfolio Main Page (3:2; a wide card shows about the middle 60% of a 3:2 image's height, or a squarer image whole). Note: not shown on the Portfolio Main Page. All three: whole, uncropped, on the Artifact's own page | 1800 × 1200 px, 3:2 | Under about 400 KB |
 | Section pictures (Case Studies, Features) | Whole, about half the page wide, beside a block of text | Any shape, up to 1600 px on the long side | Under about 300 KB |
 | Gallery image (Gallery) | A square crop in the gallery grid; whole on its own page | Any shape, up to 2000 px on the long side | Under about 500 KB |
 | Résumé (Profile) | Downloaded, not shown | PDF | Under 1 MB |
@@ -27,8 +27,8 @@ Any editor that can resize and export will do: Lightroom, Photoshop, Affinity, G
 2. **Resize** to the pixel size in the table above.
 3. **Choose the format:**
    - **JPEG** for photographs and 3D renders. Quality 75–85 is usually indistinguishable from 100 at a fraction of the size.
-   - **PNG** for screenshots with interface text, flat-colour art and pixel art, where JPEG blurs sharp edges. Scale pixel art by a whole number (2×, 3×, 4×) with "nearest neighbour" resampling so pixels stay square.
-4. **Use the sRGB colour profile**, so colours look the same in every browser.
+   - **PNG** for screenshots with interface text, flat-color art and pixel art, where JPEG blurs sharp edges. Scale pixel art by a whole number (2×, 3×, 4×) with "nearest neighbor" resampling so pixels stay square.
+4. **Use the sRGB color profile**, so colors look the same in every browser.
 5. **Check the file size** before uploading. Over the target? Lower the JPEG quality a step, or reduce the pixel size.
 
 Game screenshots: capture at the resolution you play at, then resize down. Pick frames that show the mechanic you're describing, not only the title screen.
@@ -50,7 +50,7 @@ These apply the class's *Prototype Guidelines for ETBD Games Portfolio (INTERNAL
 | Caption (Case Studies, Features, Notes) | What it is and what you did, in one line | "Puzzle game / Unity / level design, team of four" |
 | Description (Case Studies, Features, Notes) | Role, tools, problem solved, outcome; for a Case Study, a short opening, with Sections that tell the story | "Designed four puzzle levels in Unity; reworked two after playtests showed players missed the light mechanic." |
 | What you did (Experience) | Start with a verb; one result per sentence | "Ran weekly playtests and turned notes into design changes." |
-| Note (Tools) | General only: how long, how much, what kind of work. It shows under the tool on your home page, so leave details of a single Artifact for that Artifact's own page | "C#; three years" or "Used on two team projects"; for Traditional media, "Pen and ink, coloured pencil, acrylic on canvas" |
+| Note (Tools) | General only: how long, how much, what kind of work. It shows under the tool on your Portfolio Main Page, so leave details of a single Artifact for that Artifact's own page | "C#; three years" or "Used on two team projects"; for Traditional media, "Pen and ink, colored pencil, acrylic on canvas" |
 
 - **Three strong Artifacts beat ten mediocre ones.** Put your best first. When you've got two Artifacts that might qualify as "best" (lucky you!), put the most recent first.  Order counts within each Presentation, and Case Studies always come first, as wide cards at the top of the Artifacts section.
 - **Every image needs words.** A visitor who has never seen your game should know what they're looking at and why it's there.

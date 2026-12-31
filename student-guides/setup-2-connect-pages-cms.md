@@ -2,7 +2,7 @@
 
 # Part 2: Connect Pages CMS
 
-*For Easel 0.9 | Last Updated: 30 December 2026*
+*For Easel 0.10 | Last Updated: 30 December 2026*
 
 1. Go to **app.pagescms.org** and click **Sign in with GitHub**. (It also offers Google and email. Use GitHub, because your repository is there.) Approve the request. The first time, it may ask you to confirm your name and email.
 2. **Give Pages CMS access to your repository.** When asked to install the Pages CMS app, choose your account, select **Only select repositories**, pick your portfolio repository, and click **Install**.

@@ -41,7 +41,7 @@ Student content is stored as plain text files, separate from the design, so it c
 
 ## What the stored files look like
 
-Each Artifact is one Markdown file: labelled fields at the top (title, Presentation, caption, image, sections), then the description as ordinary text. Pages CMS writes these files; Hugo turns them into pages. Examples will be added with the new sample portfolios.
+Each Artifact is one Markdown file: labeled fields at the top (title, Presentation, caption, image, sections), then the description as ordinary text. Pages CMS writes these files; Hugo turns them into pages. Examples will be added with the new sample portfolios.
 
 ## More in this repository
 

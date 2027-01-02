@@ -2,7 +2,7 @@
 
 # Troubleshooting
 
-*For Easel 0.10 | Last Updated: 30 December 2026*
+*For Easel 0.11 | Last Updated: 1 January 2027*
 
 | What you see | Likely cause | What to do |
 | --- | --- | --- |

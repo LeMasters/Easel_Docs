@@ -1,6 +1,6 @@
 > **Caveat lector:** Mostly written by Claude AI.
 
-# How to Set Up Your Own Domain Name
+# Setting Up Your Own Domain
 
 *Last Updated: 27 December 2026*
 

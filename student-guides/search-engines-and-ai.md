@@ -1,8 +1,8 @@
 > **Caveat lector:** Mostly written by Claude AI.
 
-# Your Portfolio, Search Engines and AI
+# Search Engines and AI
 
-*Last Updated: 27 December 2026*
+*Last Updated: 1 January 2027*
 
 A guide for students using Easel, the Portfolio engine | 19 Nov 2026 | Garrison LeMasters
 
@@ -24,9 +24,9 @@ You do. In the U.S., copyright belongs to you the moment your work exists, with 
 
 Be careful with work that isn't only yours:
 
-- **Team projects.** Teammates may own the work jointly with you. Name your role and credit the team on the Artifact's page.
+- **Team projects.** Teammates may own the work jointly with you. Name your role and credit the team on the work's page.
 - **Client or sponsored projects.** You may have signed an agreement that gives the work to the client or limits what you can show. Check before you post.
-- **Assets you didn't make.** Asset-store art, music, sound effects, fonts and code libraries belong to their makers. Credit them in the Artifact's description, and follow their licenses.
+- **Assets you didn't make.** Asset-store art, music, sound effects, fonts and code libraries belong to their makers. Credit them in the work's description, and follow their licenses.
 
 This guide is general information, not legal advice. For questions about a specific project, ask your instructor or Miami's Office of General Counsel.
 
@@ -36,10 +36,10 @@ The site already does the technical part of search-engine optimisation (SEO); wh
 
 | The site does this for you | Only you can do this |
 | --- | --- |
-| Page titles built from your name, area of expertise and Artifact titles | Write an area of expertise people would actually search for ("3D environment artist", "systems designer") |
-| A short description of every page, from your expertise line and captions | Give every Artifact a clear title and a one-line caption |
+| Page titles built from your name, area of expertise and work titles | Write an area of expertise people would actually search for ("3D environment artist", "systems designer") |
+| A short description of every page, from your expertise line and captions | Give every work a clear title and a one-line caption |
 | A sitemap listing your pages, so search engines don't miss any | Fill in **Alt text** for every image: search engines read it, and so do people using screen readers |
-| Structured data telling search engines this is a person's portfolio and each Artifact is a creative work by you | Link to your portfolio from LinkedIn, itch.io, ArtStation, GitHub, your résumé and email signature |
+| Structured data telling search engines this is a person's portfolio and each work is a creative work by you | Link to your portfolio from LinkedIn, itch.io, ArtStation, GitHub, your résumé and email signature |
 | Fast pages, sized images and proper headings, which search engines favour | Use the same name everywhere, so search engines connect your profiles |
 
 **Optional: Google Search Console.** This free Google tool shows whether Google has found your site and which searches lead to it.
@@ -112,12 +112,12 @@ Anything on a public website can be copied by a person or a program that ignores
 - **Watermarks are a trade-off.** A small name or address on an image discourages casual reuse but can distract reviewers. Many portfolios skip them.
 - **Keep proof of authorship.** Dated working files, version history and process images show the work is yours if it's ever disputed.
 - **If someone copies your work:** contact them first. If that fails, the site hosting the copy usually has a copyright takedown form (in the U.S., a DMCA notice). Your instructor or Miami's Office of General Counsel can advise.
-- **If you used AI tools in an Artifact,** say how in its description. Many employers and courses expect it, and it avoids questions later.
+- **If you used AI tools in a work,** say how in its description. Many employers and courses expect it, and it avoids questions later.
 
 ## Checklist before you share your site
 
 - [ ] My area of expertise says what I do, in words people would search for
-- [ ] Every Artifact has a clear title and a one-line caption
+- [ ] Every work has a clear title and a one-line caption
 - [ ] Every image has alt text
 - [ ] Team projects name my role and credit my teammates
 - [ ] Client or sponsored work is cleared for posting

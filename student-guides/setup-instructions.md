@@ -1,8 +1,8 @@
 > **Caveat lector:** Mostly written by Claude AI.
 
-# Your Portfolio Site: Setup Instructions
+# Setup Instructions
 
-Garrison LeMasters | For Easel 0.10 | Last Updated: 30 December 2026
+Garrison LeMasters | For Easel 0.11 | Last Updated: 1 January 2027
 
 ## Overview
 
@@ -16,12 +16,12 @@ You will end up with a portfolio site built with Easel, the department's Portfol
 
 Each time you save a form, GitHub rebuilds your site. Changes appear one to two minutes later.
 
-Before you start, read the companion page, [Portfolio Site: Best Practices](best-practices.md), for photo sizes and writing advice.
+Before you start, read the companion page, [Best Practices](best-practices.md), for photo sizes and writing advice.
 
 ## The steps
 
-- [Part 1: Get your copy of Easel](setup-1-copy-easel.md)
+- [Part 1: Get Your Copy of Easel](setup-1-copy-easel.md)
 - [Part 2: Connect Pages CMS](setup-2-connect-pages-cms.md)
-- [Part 3: Fill in the forms](setup-3-fill-in-the-forms.md)
-- [Part 4: Publish, check, update](setup-4-publish-and-update.md)
+- [Part 3: Fill In the Forms](setup-3-fill-in-the-forms.md)
+- [Part 4: Publish, Check, Update](setup-4-publish-and-update.md)
 - [Troubleshooting](setup-troubleshooting.md)

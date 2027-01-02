@@ -1,8 +1,8 @@
 > **Caveat lector:** Mostly written by Claude AI.
 
-# Fill Out the Worksheets
+# Filling Out the Worksheets
 
-*Last Updated: 30 December 2026*
+*Last Updated: 1 January 2027*
 
 Portfolios are lengthy, strategic documents, and require a lot of planning. Fill out these worksheets before you go online to add content to your Portfolio. They are all in one Google Doc, with a tab for each worksheet.
 
@@ -19,5 +19,5 @@ Portfolios are lengthy, strategic documents, and require a lot of planning. Fill
 ## What's inside
 
 - **About you:** Profile, Experience, Education, Tools
-- **Your Artifacts:** Case Study, Feature, Note, Gallery Image
+- **Your Work:** Case Study, Project, Sample, Gallery Item
 - **Reference:** Organizing Your Images, with a table of image sizes

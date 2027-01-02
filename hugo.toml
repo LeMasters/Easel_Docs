@@ -21,7 +21,7 @@ disableKinds = ["section", "taxonomy", "term", "rss"]
     excludeFiles = ["start-here.md", "images/**"]
   # Hidden since 29 December 2026: students use the Google Doc linked from student-guides/worksheets.md.
   # To show these pages again, remove the "# " from the next four lines and, in start-here.md,
-  # link "Fill out the worksheets" to ../worksheets/Easel_Worksheets_Master.md.
+  # link "Filling Out the Worksheets" to ../worksheets/Easel_Worksheets_Master.md.
   # [[module.mounts]]
   #   source = "worksheets"
   #   target = "content"

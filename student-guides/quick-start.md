@@ -1,7 +1,7 @@
 # Quick Start
 ## Create an Empty Portfolio
 
-*For Easel 0.10 | Last Updated: 30 December 2026*
+*For Easel 0.11 | Last Updated: 1 January 2027*
 
 Creating an empty Portfolio with Easel Portfolio Engine is easy.  Making that Portfolio into an accurate reflection of who you are is not as easy!  So let's start with the easy part.
 
@@ -10,7 +10,7 @@ In this Quick Start document, you will:
 2. Fill out your Portfolio Worksheets on Google Docs;
 3. Enter that content into the empty Portfolio.
  
-This Quick Start document covers Step 1.  The other two steps are covered in [Fill Out the Worksheets](worksheets.md) and [Fill in the forms](setup-3-fill-in-the-forms.md).
+This Quick Start document covers Step 1.  The other two steps are covered in [Filling Out the Worksheets](worksheets.md) and [Part 3: Fill In the Forms](setup-3-fill-in-the-forms.md).
 
 For step 1, you just need a web browser and about 15 minutes. Everything is free; the content is non-proprietary and portable.
 
